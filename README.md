@@ -22,9 +22,10 @@ Welcome to my GitHub profile! I'm a B.Tech Data Science student passionate about
 
 ### Programming
 - Python
-- C
-- C++
+- Java
 - SQL
+- R Programming 
+- Javascript,HTML,CSS
 
 ### Data Science
 - NumPy
